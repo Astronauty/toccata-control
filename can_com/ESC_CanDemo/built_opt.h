@@ -1,0 +1,3 @@
+#pragma once
+#define HAL_FDCAN_MODULE_ENABLED
+#define ARDUINO_B_G431B_ESC1
